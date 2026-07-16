@@ -1,5 +1,8 @@
 # OpenTelemetry OAuth End-to-End Tracing
 
+[![Quality](https://img.shields.io/badge/quality-demo-red)](https://curity.io/resources/code-examples/status/)
+[![Availability](https://img.shields.io/badge/availability-source-blue)](https://curity.io/resources/code-examples/status/)
+
 An example end-to-end deployment for a phantom token flow that uses OpenTelemetry tracing.
 
 ## Phantom Token Flow
